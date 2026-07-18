@@ -6,6 +6,8 @@ topics: ["LT", "Remix", "React", "コンポーネント設計"]
 published: true
 ---
 
+> 📢 この記事は [zenn-techblog](https://github.com/komechan-rh/zenn-techblog) に移行しました。
+
 # 初めに
 
 こんにちは！

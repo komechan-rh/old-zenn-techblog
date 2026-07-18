@@ -1,3 +1,5 @@
+> 📢 このリポジトリは [zenn-techblog](https://github.com/komechan-rh/zenn-techblog) に移行しました。新しい記事はそちらで管理しています。
+
 # Zenn CLI
 
 * [📘 How to use](https://zenn.dev/zenn/articles/zenn-cli-guide)
